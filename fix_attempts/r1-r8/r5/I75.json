@@ -1,0 +1,20 @@
+{
+  "id": "I75",
+  "original_name": "伊織_悪い顔.png",
+  "raw_sha256": "8ec89cd054821bda7f5e067fa15f5528fa881c3fdf75d8bd933a0be69f4e8813",
+  "raw_size": [
+    1728,
+    2368
+  ],
+  "mode": "alpha",
+  "candidate_sha256": "664f109db49b5097f0ef629d9d71f2d2ec8b80042c64fefbb37c652cac281300",
+  "bbox": [
+    80,
+    101,
+    516,
+    832
+  ],
+  "bottom": 436,
+  "white": [],
+  "transparent": 0.613
+}

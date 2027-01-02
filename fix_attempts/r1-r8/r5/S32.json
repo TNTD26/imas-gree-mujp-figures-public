@@ -1,0 +1,28 @@
+{
+  "id": "S32",
+  "original_name": "金美希_C1ニッコリ.png",
+  "raw_sha256": "9d9ef640f2e6b4f676017e3fc0db36eec5841547edf811a1be569b313da5f511",
+  "raw_size": [
+    1728,
+    2368
+  ],
+  "mode": "white",
+  "candidate_sha256": "b2637612ca067f7f8181f7c9caef984e1941c31e724e9c5dc66e5a6a28f2030f",
+  "bbox": [
+    86,
+    32,
+    604,
+    832
+  ],
+  "bottom": 306,
+  "white": [
+    [
+      446,
+      155,
+      383,
+      178,
+      440
+    ]
+  ],
+  "transparent": 0.538
+}

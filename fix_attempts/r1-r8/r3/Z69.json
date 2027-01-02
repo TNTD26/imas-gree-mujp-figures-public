@@ -1,0 +1,20 @@
+{
+  "id": "Z69",
+  "original_name": "雪歩_首傾げ_1.png",
+  "raw_sha256": "f4ce9dbe8512e6c0a55a5a03641d5ed3432017785d19c6df1cb416b43f11ddff",
+  "raw_size": [
+    1728,
+    2368
+  ],
+  "mode": "alpha",
+  "candidate_sha256": "9cdeda3f402bbbdafe19f6ea1a27373c690fffbc52b120698ee8f1795e02e1fc",
+  "bbox": [
+    152,
+    68,
+    450,
+    832
+  ],
+  "bottom": 298,
+  "white": [],
+  "transparent": 0.69
+}

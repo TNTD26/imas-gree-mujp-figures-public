@@ -1,0 +1,20 @@
+{
+  "id": "Z37",
+  "original_name": "雪歩_哀しい.png",
+  "raw_sha256": "33d836c733163f09a8a7ddbca6245168f70b89911959c7393b96e8893471b37f",
+  "raw_size": [
+    1728,
+    2368
+  ],
+  "mode": "alpha",
+  "candidate_sha256": "fbeb8d894ded74e89da9e836761ffc4dfa5af41e7a2c4bc8424ed7a334cece66",
+  "bbox": [
+    137,
+    68,
+    465,
+    832
+  ],
+  "bottom": 328,
+  "white": [],
+  "transparent": 0.661
+}

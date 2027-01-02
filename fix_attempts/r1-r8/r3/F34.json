@@ -1,0 +1,20 @@
+{
+  "id": "F34",
+  "original_name": "亜美_泣き.png",
+  "raw_sha256": "3fd2e5b85657c1aff5b5c90b7ebf1a6b6ba0e8228b3117025bbb6f95f2668244",
+  "raw_size": [
+    1728,
+    2368
+  ],
+  "mode": "alpha",
+  "candidate_sha256": "7b1c1bcfca6d236310d0ddd7a5ee5f379c43c1b43ffbb06b04482737cb7d3bf3",
+  "bbox": [
+    88,
+    38,
+    480,
+    832
+  ],
+  "bottom": 198,
+  "white": [],
+  "transparent": 0.672
+}
